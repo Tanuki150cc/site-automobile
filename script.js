@@ -79,7 +79,7 @@ const cars = [
         description: "Une supercar italienne au style audacieux et aux performances remarquables."
     },
     {
-        id :7,
+        id: 7,
         name: "DS 7",
         brand: "DS",
         price: 71000,
@@ -89,6 +89,19 @@ const cars = [
         category: "SUV",
         image: "https://autocentrumgroup.pl/wp-content/uploads/2024/08/2018_DS_7_Crossback_Ultra_Prestige_PTC_1.6_Front-1536x818.jpg",
         description: "un suv grand et performant, recommandé aux grandes familles",
+    },
+    {
+        id: 8,
+        name: "Megane III R.S",
+        brand: "renault",
+        price: 80000,
+        year: 2024,
+        power: "150 ch",
+        speed: "270 km/h",
+        category: "berline",
+        image: "https://io-fsly-bfmtv.cdn.nextradiotv.com/5A0IRN3jJwlgRVc6ITYk1GUg2Ec=/0x0:2048x1350/800x0/images/Nouvelle-Renault-5-1950791.webp",
+        description: "La Renault 5 est une citadine française lancée en 1972, ayant connu un immense succès avec plus de 5 millions d'exemplaires vendus jusqu'en 1984, caractérisée par son style innovant et ses pare-chocs en plastique. Elle a été remplacée par la Supercinq avant de revenir en 2024 sous la forme de la Renault 5 E-Tech Electric"
+        
     }
 ];
 
