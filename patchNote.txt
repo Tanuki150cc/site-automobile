@@ -1,2 +1,3 @@
 v0.00.1 = index.html déplacé à la racine
 v0.00.2 = index.html et script.js ont été modifié
+v0.00.3 = correction image DS7

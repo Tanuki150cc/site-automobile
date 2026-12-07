@@ -87,7 +87,7 @@ const cars = [
         power: "360ch",
         speed: "235 km/h",
         category: "SUV",
-        image: "https://www.qwant.com/?t=images&q=image+ds7&o=0%3A303F22007BD185187BD77B48599EE643474B448E",
+        image: "https://autocentrumgroup.pl/wp-content/uploads/2024/08/2018_DS_7_Crossback_Ultra_Prestige_PTC_1.6_Front-1536x818.jpg",
         description: "un suv grand et performant, recommandé aux grandes familles",
     }
 ];
