@@ -77,6 +77,18 @@ const cars = [
         category: "Supercar",
         image: "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?w=900",
         description: "Une supercar italienne au style audacieux et aux performances remarquables."
+    },
+    {
+        id :7,
+        name: "DS 7",
+        brand: "DS",
+        price: 71000,
+        year: 2017,
+        power: "360ch",
+        speed: "235 km/h",
+        category: "SUV",
+        image: "https://www.qwant.com/?t=images&q=image+ds7&o=0%3A303F22007BD185187BD77B48599EE643474B448E",
+        description: "un suv grand et performant, recommandé aux grandes familles",
     }
 ];
 
