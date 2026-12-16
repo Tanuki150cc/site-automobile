@@ -116,7 +116,19 @@ const cars = [
         description: "La Renault Twingo de 1999 fait partie de la première génération (Twingo I, issue du restylage de 1998) : c'est une mini-citadine monocorps 3 portes pensée pour la ville, compacte (environ 3,43 m de long) mais étonnamment habitable grâce à ses grandes surfaces vitrées et sa position de conduite haute"
         
     },
-    
+    {
+        id: 10,
+        name: "Ferrari F80",
+        brand: "Ferrari",
+        price: 7400000,
+        year: 2025-2027,
+        power: "1200 ch",
+        speed: "350 km/h",
+        category: "hypercar",
+        image: "https://www.amalgamcollection.com/cdn/shop/files/DESKTOP_HERO_IMAGE_-_Ferrari_F80_Rosso_Supercar_-_M6347-SC1.jpg?v=1789415517&width=2000",
+        description: "La Ferrari F80 est l’hypercar hybride porte-drapeau de Maranello qui succède à la LaFerrari, développant 1 200 ch cumulés et limitée à 799 exemplaires"
+
+    },    
 ];
 
 

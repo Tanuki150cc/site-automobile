@@ -173,7 +173,7 @@
                 </div>
             </div>
 
-            <form id="contactForm">
+            <form id="contactForm" onsubmit="envoyerMail(event)">
 
                 <div class="form-row">
                     <input type="text" id="name"
@@ -228,6 +228,33 @@
     </div>
 
     <script src="script.js"></script>
+    <script>
+function envoyerMail(event) {
+    event.preventDefault();
+
+    // Récupération des informations
+    const nom = document.getElementById("name").value;
+    const email = document.getElementById("email").value;
+    const sujet = document.getElementById("subject").value;
+    const message = document.getElementById("message").value;
+
+    // Adresse de destination
+    const destinataire = "contact@tonsite.com";
+
+    // Création du contenu du mail
+    const corps = 
+        "Nom : " + nom + "\n" +
+        "Email : " + email + "\n\n" +
+        "Message :\n" + message;
+
+    // Ouverture de la messagerie
+    const lien = "mailto:" + destinataire +
+        "?subject=" + encodeURIComponent(sujet) +
+        "&body=" + encodeURIComponent(corps);
+
+    window.location.href = lien;
+}
+</script>
 
 </body>
 </html>
