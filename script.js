@@ -121,7 +121,7 @@ const cars = [
         name: "Ferrari F80",
         brand: "Ferrari",
         price: 7400000,
-        year: 2025-2027,
+        year: 2025,
         power: "1200 ch",
         speed: "350 km/h",
         category: "hypercar",
