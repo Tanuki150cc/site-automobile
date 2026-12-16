@@ -92,7 +92,7 @@ const cars = [
     },
     {
         id: 8,
-        name: "Megane III R.S",
+        name: "Renault R5",
         brand: "renault",
         price: 80000,
         year: 2024,
