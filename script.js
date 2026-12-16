@@ -102,7 +102,21 @@ const cars = [
         image: "https://io-fsly-bfmtv.cdn.nextradiotv.com/5A0IRN3jJwlgRVc6ITYk1GUg2Ec=/0x0:2048x1350/800x0/images/Nouvelle-Renault-5-1950791.webp",
         description: "La Renault 5 est une citadine française lancée en 1972, ayant connu un immense succès avec plus de 5 millions d'exemplaires vendus jusqu'en 1984, caractérisée par son style innovant et ses pare-chocs en plastique. Elle a été remplacée par la Supercinq avant de revenir en 2024 sous la forme de la Renault 5 E-Tech Electric"
         
-    }
+    },
+    {
+        id: 9,
+        name: "Renault Twingo 1999",
+        brand: "Renault",
+        price: 12000,
+        year: 1999,
+        power: "60 ch",
+        speed: "150 km/h",
+        category: "berline",
+        image: "https://cloudfront-eu-central-1.images.arcpublishing.com/lepoint/EZNB5TLNEJPQLIYLO72HSM7F4E.jpg",
+        description: "La Renault Twingo de 1999 fait partie de la première génération (Twingo I, issue du restylage de 1998) : c'est une mini-citadine monocorps 3 portes pensée pour la ville, compacte (environ 3,43 m de long) mais étonnamment habitable grâce à ses grandes surfaces vitrées et sa position de conduite haute"
+        
+    },
+    
 ];
 
 
