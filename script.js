@@ -128,7 +128,20 @@ const cars = [
         image: "https://www.amalgamcollection.com/cdn/shop/files/DESKTOP_HERO_IMAGE_-_Ferrari_F80_Rosso_Supercar_-_M6347-SC1.jpg?v=1789415517&width=2000",
         description: "La Ferrari F80 est l’hypercar hybride porte-drapeau de Maranello qui succède à la LaFerrari, développant 1 200 ch cumulés et limitée à 799 exemplaires"
 
-    },    
+    },   
+    {
+        id: 11,
+        name: "McLaren F1",
+        brand: "McLaren",
+        price: 23900000,
+        year: 1995,
+        power: "627 ch",
+        speed: "391",
+        category: "hypercar surboostée",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvnD5wb-X9jMVJ5uWaAexXLXGLS4pHnee3XsodwxlZGA&s=10",
+        description: "La McLaren F1 est une supercar mythique conçue par Gordon Murray et produite à Woking entre 1993 et 1998 (106 exemplaires), célèbre pour son V12 atmosphérique BMW de 6,1 L (627 ch) et son poste de conduite central."
+        
+    },
 ];
 
 

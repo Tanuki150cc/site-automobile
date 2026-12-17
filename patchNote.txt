@@ -8,3 +8,4 @@ v0.01.1 = correction renault par Renault
 v0.02.1 = ajout php et ajout ferrari f80
 v0.02.2 = mini modif du mail
 v0.02.3 = autre mini modif
+v0.02.4 = rajout McLaren F1
