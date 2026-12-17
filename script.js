@@ -136,10 +136,23 @@ const cars = [
         price: 23900000,
         year: 1995,
         power: "627 ch",
-        speed: "391",
+        speed: "391 km/h",
         category: "hypercar surboostée",
         image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvnD5wb-X9jMVJ5uWaAexXLXGLS4pHnee3XsodwxlZGA&s=10",
         description: "La McLaren F1 est une supercar mythique conçue par Gordon Murray et produite à Woking entre 1993 et 1998 (106 exemplaires), célèbre pour son V12 atmosphérique BMW de 6,1 L (627 ch) et son poste de conduite central."
+
+    },
+    {
+        id: 12,
+        name: "McLaren Senna",
+        brand: "McLaren",
+        price: 1000000,
+        year: 2017,
+        power: "800 ch",
+        speed: "340 km/h",
+        category: "hypercar",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1Ewx01Ndsn_f96uRx8J83CwoqHHLT9pLjn_8zIE7ufw&s=10",
+        description: "La McLaren Senna est une  [Début de la mise en surbrillance] hypercar britannique à production limitée (500 exemplaires), conçue avant tout pour la performance sur circuit tout en restant homologuée pour la route [Fin de la mise en surbrillance] . Troisième modèle de la gamme Ultimate Series (aux côtés des F1 et P1, sans en être l'héritière directe), elle rend hommage au triple champion du monde de Formule 1 Ayrton Senna.⁠"
         
     },
 ];

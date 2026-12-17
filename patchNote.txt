@@ -9,3 +9,4 @@ v0.02.1 = ajout php et ajout ferrari f80
 v0.02.2 = mini modif du mail
 v0.02.3 = autre mini modif
 v0.02.4 = rajout McLaren F1
+v0.02.5 = rajout mclaren senna
