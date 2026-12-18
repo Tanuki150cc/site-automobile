@@ -18,3 +18,4 @@ v0.03.4 = deplacement du bouton qui ouvre "https://clg-camus-bois-colombes.ac-ve
 v0.03.4 = redeplacement du bouton qui ouvre "https://clg-camus-bois-colombes.ac-versailles.fr/"
 v0.03.5 = ajout Tesla model Y 
 v0.03.6 = ajout Chevrolet Camaro VI 
+v0.03.6 = id: 14 ne s'affiche pas
