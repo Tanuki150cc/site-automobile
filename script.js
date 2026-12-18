@@ -168,7 +168,19 @@ const cars = [
       description: "Le Tesla Model Y est un SUV familial 100 % électrique (5 ou 7 places) reconnu pour son grand volume de chargement (plus de 2 100 L sièges rabattus), son intérieur minimaliste centré sur un grand écran tactile et son accès direct au réseau de Superchargeurs Tesla. Disponible en propulsion ou transmission intégrale, il offre entre 450 et 600 km d'autonomie WLTP selon la version, avec un restylage récent (« Juniper ») apportant un design modernisé à bandeaux LED, un confort acoustique renforcé et un écran arrière pour les passagers."
       
     },
-    
+    {
+      id: 14,
+      name: "Chevrolet Camaro VI",
+      brand: "Chevrolet",
+      price: 105000,
+      year: 2016,
+      power: "470 ch",
+      speed: "318 km/h",
+      category: "coupé sportif",
+      image: "https://www.automoli.com/common/vehicles/_assets/img/gallery/f55/chevrolet-camaro-vi.webp",
+      description: "La Chevrolet Camaro est une célèbre muscle car américaine produite de 1966 à 2023, connue pour son design agressif, sa propulsion et ses puissants moteurs V8 offrant un rapport prix/performances redoutable face à la Ford Mustang."
+
+    },
 ];
 
 
