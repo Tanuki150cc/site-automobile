@@ -75,7 +75,7 @@ const questions = [
     correct: 3
   },
   {
-    question: "Quelle marque fabrique la Lamborghini Aventador ?",
+    question: "Quelle marque fabrique la Aventador ?",
     answers: ["Ferrari", "Lamborghini", "Porsche", "McLaren"],
     correct: 1
   },
@@ -110,7 +110,7 @@ const questions = [
     correct: 1
   },
   {
-    question: "Quelle marque fabrique la McLaren P1 ?",
+    question: "Quelle marque fabrique la P1 ?",
     answers: ["McLaren", "Ferrari", "Bugatti", "Porsche"],
     correct: 0
   }

@@ -11,3 +11,4 @@ v0.02.3 = autre mini modif
 v0.02.4 = rajout McLaren F1
 v0.02.5 = rajout mclaren senna
 v0.03.0 = ajout quiz dans index.html et ajout quiz.js
+v0.03.1 = modif de quiz.js
