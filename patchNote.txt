@@ -13,3 +13,4 @@ v0.02.5 = rajout mclaren senna
 v0.03.0 = ajout quiz dans index.html et ajout quiz.js
 v0.03.1 = modif de quiz.js
 v0.03.2 = ajout du bouton qui ouvre "https://clg-camus-bois-colombes.ac-versailles.fr/"
+v0.03.3 = supression du bouton quiz 
