@@ -21,3 +21,4 @@ v0.03.6 = ajout Chevrolet Camaro VI
 v0.03.6 = id: 14 ne s'affiche pas
 v0.03.7 = ajout Chevrolet Camaro VI 
 v0.03.7 = le site me fais chier
+v0.03.8 = ajout  Porsche 911 GT3 RS 

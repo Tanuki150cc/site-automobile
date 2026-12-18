@@ -181,7 +181,19 @@ const cars = [
     image: "https://www.automoli.com/common/vehicles/_assets/img/gallery/f55/chevrolet-camaro-vi.webp",
     description: "La Chevrolet Camaro est une célèbre muscle car américaine produite de 1966 à 2023, connue pour son design agressif, sa propulsion et ses puissants moteurs V8 offrant un rapport prix/performances redoutable face à la Ford Mustang."
 },
+{
+    id: 15,
+    name: "911 GT3 RS",
+    brand: "Porsche",
+    price: 260000,
+    year: "entre 2003 et 2026",
+    power: "525 ch",
+    speed: "312 km/h",
+    category: "sportive",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSV5N-eK3oKg8otQ9OBnfiwii0RjnDcwob2GR7pQPy56w&s=10",
+    description: "La Porsche 911 GT3 RS (génération 992) est la version la plus radicale de la 911 homologuée pour la route, directement dérivée de la compétition et conçue pour maximiser les performances sur circuit."
 
+},
 ];
 
 
