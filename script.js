@@ -152,9 +152,22 @@ const cars = [
         speed: "340 km/h",
         category: "hypercar",
         image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1Ewx01Ndsn_f96uRx8J83CwoqHHLT9pLjn_8zIE7ufw&s=10",
-        description: "La McLaren Senna est une  [Début de la mise en surbrillance] hypercar britannique à production limitée (500 exemplaires), conçue avant tout pour la performance sur circuit tout en restant homologuée pour la route [Fin de la mise en surbrillance] . Troisième modèle de la gamme Ultimate Series (aux côtés des F1 et P1, sans en être l'héritière directe), elle rend hommage au triple champion du monde de Formule 1 Ayrton Senna.⁠"
+        description: "La McLaren Senna est une hypercar britannique à production limitée (500 exemplaires), conçue avant tout pour la performance sur circuit tout en restant homologuée pour la route . Troisième modèle de la gamme Ultimate Series (aux côtés des F1 et P1, sans en être l'héritière directe), elle rend hommage au triple champion du monde de Formule 1 Ayrton Senna.⁠"
         
     },
+    {
+      id: 13,
+      name: "Tesla Model Y",
+      brand: "Tesla",
+      price: 60000,
+      year: 2021,
+      power: "300 ch",
+      speed: "250 km/h",
+      category: "SUV",
+      image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUajZ11jdNWk_dxbZTcq_0NOV_57sLnK4F7NgJ-vjuxg&s=10",
+      desciption: "Le Tesla Model Y est un SUV familial 100 % électrique (5 ou 7 places) reconnu pour son grand volume de chargement (plus de 2 100 L sièges rabattus), son intérieur minimaliste centré sur un grand écran tactile et son accès direct au réseau de Superchargeurs Tesla. Disponible en propulsion ou transmission intégrale, il offre entre 450 et 600 km d'autonomie WLTP selon la version, avec un restylage récent (« Juniper ») apportant un design modernisé à bandeaux LED, un confort acoustique renforcé et un écran arrière pour les passagers."
+      
+     },
 ];
 
 
