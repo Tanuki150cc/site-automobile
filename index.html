@@ -223,6 +223,34 @@
 
     </main>
 
+            <!-- HTML -->
+        <button id="openLinkBtn" class="custom-button">Visiter le site de mon collège</button>
+
+        <style>
+        /* CSS */
+        .custom-button {
+        background-color: #0066cc;
+        color: white;
+        padding: 10px 20px;
+        font-size: 16px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: background-color 0.2s;
+        }
+
+        .custom-button:hover {
+        background-color: #004d99;
+        }
+        </style>
+
+        <script>
+        /* JavaScript */
+        document.getElementById('openLinkBtn').addEventListener('click', function() {
+        window.open('https://clg-camus-bois-colombes.ac-versailles.fr/', '_blank');
+        });
+        </script>
+
     <!-- FOOTER -->
     <footer>
         <a href="#accueil" class="logo">LUXURY<span>MOTORS</span></a>
