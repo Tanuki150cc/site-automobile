@@ -461,13 +461,15 @@ displayFavorites();
 });
 
 
+
 // FENÊTRE DÉTAILS
 
 const modal = document.getElementById("carModal");
 const modalBody = document.getElementById("modalBody");
 const modalClose = document.getElementById("modalClose");
 
-carGrid.addEventListener("click", function(event) {
+// Fonction commune pour le catalogue et les favoris
+function handleCarDetails(event) {
 
     const button = event.target.closest("[data-details]");
 
@@ -508,9 +510,14 @@ carGrid.addEventListener("click", function(event) {
     modal.setAttribute("aria-hidden", "false");
     document.body.style.overflow = "hidden";
 
-    document.getElementById("contactCar").addEventListener("click", closeModal);
+    document.getElementById("contactCar")
+        .addEventListener("click", closeModal);
+}
 
-});
+// Activation sur les deux sections
+carGrid.addEventListener("click", handleCarDetails);
+favoritesGrid.addEventListener("click", handleCarDetails);
+
 
 
 // FERMETURE DE LA MODALE

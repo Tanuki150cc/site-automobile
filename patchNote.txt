@@ -25,3 +25,4 @@ v0.03.8 = ajout  Porsche 911 GT3 RS
 v0.03.9 = ajout McLaren 720S GT3
 v0.03.9 = changement de la couleur du bouton du site du collège 
 v0.04.0 = ajout section favoris
+v0.04.1 = ajout details dans favoris
