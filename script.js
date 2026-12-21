@@ -218,6 +218,11 @@ const brandFilter = document.getElementById("brandFilter");
 const sortFilter = document.getElementById("sortFilter");
 const resultsCount = document.getElementById("resultsCount");
 const noResults = document.getElementById("noResults");
+// ÉLÉMENTS FAVORIS
+
+const favoritesGrid = document.getElementById("favoritesGrid");
+const favoritesCount = document.getElementById("favoritesCount");
+const noFavorites = document.getElementById("noFavorites");
 
 
 // FAVORIS
@@ -309,6 +314,82 @@ function displayCars(list) {
 
 }
 
+// AFFICHAGE DE LA SECTION FAVORIS
+
+function displayFavorites() {
+
+    const favoriteCars = cars.filter(car =>
+        favorites.includes(car.id)
+    );
+
+    favoritesGrid.innerHTML = "";
+
+    favoritesCount.textContent =
+        favoriteCars.length +
+        (favoriteCars.length > 1
+            ? " véhicules favoris"
+            : " véhicule favori");
+
+    noFavorites.style.display =
+        favoriteCars.length === 0 ? "block" : "none";
+
+    favoriteCars.forEach(car => {
+
+        const card = document.createElement("article");
+        card.className = "car-card";
+
+        card.innerHTML = `
+            <div class="car-image">
+
+                <img src="${car.image}"
+                     alt="${car.brand} ${car.name}"
+                     loading="lazy">
+
+                <span class="car-badge">${car.category}</span>
+
+                <button
+                    class="favorite active"
+                    data-favorite="${car.id}"
+                    aria-label="Retirer des favoris"
+                    aria-pressed="true">
+                    ♥
+                </button>
+
+            </div>
+
+            <div class="car-info">
+
+                <p class="car-brand">${car.brand}</p>
+
+                <h3>${car.name}</h3>
+
+                <div class="car-specs">
+                    <span>${car.year}</span>
+                    <span>${car.power}</span>
+                    <span>${car.speed}</span>
+                </div>
+
+                <div class="car-footer">
+
+                    <p class="car-price">
+                        ${formatPrice(car.price)}
+                    </p>
+
+                    <button class="details-button"
+                            data-details="${car.id}">
+                        DÉTAILS →
+                    </button>
+
+                </div>
+
+            </div>
+        `;
+
+        favoritesGrid.appendChild(card);
+
+    });
+
+}
 
 // RECHERCHE ET FILTRES
 
@@ -370,11 +451,12 @@ carGrid.addEventListener("click", function(event) {
     }
 
     localStorage.setItem(
-        "luxuryFavorites",
-        JSON.stringify(favorites)
-    );
+    "luxuryFavorites",
+    JSON.stringify(favorites)
+);
 
-    filterCars();
+filterCars();
+displayFavorites();
 
 });
 
@@ -520,5 +602,6 @@ contactForm.addEventListener("submit", function(event) {
 // INITIALISATION DU SITE
 
 displayCars(cars);
+displayFavorites();
 
 console.log("LUXURY MOTORS est lancé !");
