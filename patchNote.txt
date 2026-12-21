@@ -23,3 +23,4 @@ v0.03.7 = ajout Chevrolet Camaro VI
 v0.03.7 = le site me fais chier
 v0.03.8 = ajout  Porsche 911 GT3 RS 
 v0.03.9 = ajout McLaren 720S GT3
+v0.03.9 = changement de la couleur du bouton du site du collège
