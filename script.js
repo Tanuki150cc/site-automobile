@@ -194,6 +194,19 @@ const cars = [
     description: "La Porsche 911 GT3 RS (génération 992) est la version la plus radicale de la 911 homologuée pour la route, directement dérivée de la compétition et conçue pour maximiser les performances sur circuit."
 
 },
+{
+    id: 16,
+    name: "720S GT3",
+    brand: "McLaren",
+    price: 500000,
+    year: 2018,
+    power: "565 ch",
+    speed: "300 km/h",
+    category: "supercar",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnqZVZMZ2dMGImfVpclqtuxs45foXyPY7QfBQZa5JkGQ&s=10",
+    description: "La McLaren 720S GT3 est une voiture de course de grand tourisme conçue par McLaren Customer Racing à partir de la supercar de route 720S, destinée aux écuries privées engagées dans les championnats internationaux GT3."
+    
+},
 ];
 
 
