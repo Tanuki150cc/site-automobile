@@ -218,6 +218,7 @@ const brandFilter = document.getElementById("brandFilter");
 const sortFilter = document.getElementById("sortFilter");
 const resultsCount = document.getElementById("resultsCount");
 const noResults = document.getElementById("noResults");
+
 // ÉLÉMENTS FAVORIS
 
 const favoritesGrid = document.getElementById("favoritesGrid");
@@ -315,7 +316,6 @@ function displayCars(list) {
 }
 
 // AFFICHAGE DE LA SECTION FAVORIS
-
 function displayFavorites() {
 
     const favoriteCars = cars.filter(car =>
@@ -514,9 +514,16 @@ function handleCarDetails(event) {
         .addEventListener("click", closeModal);
 }
 
-// Activation sur les deux sections
-carGrid.addEventListener("click", handleCarDetails);
-favoritesGrid.addEventListener("click", handleCarDetails);
+// Activation des détails dans le catalogue et les favoris
+document.addEventListener("click", function(event) {
+
+    const button = event.target.closest("[data-details]");
+
+    if (!button) return;
+
+    handleCarDetails(event);
+
+});
 
 
 
